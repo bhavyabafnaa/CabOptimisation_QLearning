@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.venv/
+venv/
+
+q_table.npy
+train_metrics.json
+training_curve.png
+
+.DS_Store
+Thumbs.db
